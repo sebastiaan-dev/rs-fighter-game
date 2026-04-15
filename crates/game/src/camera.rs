@@ -9,5 +9,8 @@ impl Plugin for IsoCameraPlugin {
 }
 
 fn setup_camera(mut commands: Commands) {
-    // TODO
+    commands.spawn((
+        Camera3d::default(),
+        Transform::from_xyz(0.0, 9.0, 0.0).looking_at(Vec3::ZERO, Vec3::Y),
+    ));
 }
